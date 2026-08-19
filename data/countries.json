@@ -1,0 +1,50 @@
+[
+  {
+    "code": "FR",
+    "name": "France",
+    "flag": "🇫🇷",
+    "currency": "EUR",
+    "symbol": "€",
+    "phone": "+33 1 84 60 22 17",
+    "phoneHref": "+33184602217",
+    "city": "Lyon",
+    "address": "12 rue des Minous, 69003 Lyon",
+    "hours": "Lun–Sam, 9h–18h"
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "flag": "🇱🇺",
+    "currency": "EUR",
+    "symbol": "€",
+    "phone": "+352 27 86 45 12",
+    "phoneHref": "+35227864512",
+    "city": "Luxembourg-Ville",
+    "address": "5 rue du Ronronnement, 1611 Luxembourg",
+    "hours": "Lun–Ven, 9h–17h30"
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "flag": "🇨🇦",
+    "currency": "CAD",
+    "symbol": "$",
+    "phone": "+1 514 555 0148",
+    "phoneHref": "+15145550148",
+    "city": "Montréal",
+    "address": "88 avenue des Chatons, Montréal, QC H2X 1Y4",
+    "hours": "Lun–Sam, 9h–18h (HE)"
+  },
+  {
+    "code": "CH",
+    "name": "Suisse",
+    "flag": "🇨🇭",
+    "currency": "CHF",
+    "symbol": "CHF",
+    "phone": "+41 22 552 63 40",
+    "phoneHref": "+41225526340",
+    "city": "Genève",
+    "address": "3 chemin des Moustaches, 1201 Genève",
+    "hours": "Lun–Ven, 9h–18h"
+  }
+]

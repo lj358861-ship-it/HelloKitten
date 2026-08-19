@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<%- include('partials/head', { title: "Contrat d'adoption — HelloKitten" }) %>
+<body>
+  <%- include('partials/nav', { page }) %>
+
+  <section class="page-header">
+    <p class="eyebrow center">🐾 Engagement</p>
+    <h1 class="section-title center">Contrat d'adoption HelloKitten</h1>
+    <p class="page-subtitle center">Un cadre commun aux quatre pays, adapté aux règles locales de chacun.</p>
+  </section>
+
+  <section class="section contract-section">
+    <div class="contract-paper">
+
+      <div class="contract-toolbar">
+        <span class="muted">Document à lire, signer et remettre le jour de l'adoption.</span>
+        <button class="btn btn-ghost small" onclick="window.print()">🖨️ Imprimer</button>
+      </div>
+
+      <article class="contract-body">
+        <h2>Préambule</h2>
+        <p>Le présent contrat encadre l'adoption d'un chaton auprès de l'association HelloKitten. Il s'applique dans les mêmes termes en France, au Luxembourg, au Canada et en Suisse, sous réserve des dispositions légales propres à chaque pays rappelées à l'article 7.</p>
+
+        <h2>Article 1 — Identification des parties</h2>
+        <p>Le contrat est conclu entre HelloKitten, représentée par son équipe locale, et l'adoptant, personne majeure justifiant d'une pièce d'identité et d'un justificatif de domicile.</p>
+
+        <h2>Article 2 — Description du chaton</h2>
+        <p>Le chaton adopté est décrit sur sa fiche (nom, race, âge, sexe) consultable sur la page « Adoption ». Il est remis identifié (puce électronique ou tatouage), vermifugé, vacciné selon son âge, et stérilisé lorsque son état de santé le permet.</p>
+
+        <h2>Article 3 — Frais d'adoption</h2>
+        <p>Une participation aux frais est demandée pour couvrir les soins vétérinaires, l'identification et la stérilisation. Le montant, exprimé dans la devise du pays d'adoption, est indiqué sur la fiche de chaque chaton et réglé le jour de la remise.</p>
+
+        <h2>Article 4 — Engagements de l'adoptant</h2>
+        <ul>
+          <li>Assurer au chaton une alimentation adaptée, un accès à l'eau propre et un suivi vétérinaire régulier.</li>
+          <li>Ne jamais abandonner, revendre ou céder le chaton sans en informer HelloKitten au préalable.</li>
+          <li>Prévenir HelloKitten de tout changement de domicile durant les douze mois suivant l'adoption.</li>
+          <li>Permettre, à sa demande, un suivi de l'association durant la période d'adaptation du chaton.</li>
+        </ul>
+
+        <h2>Article 5 — Engagements de HelloKitten</h2>
+        <p>HelloKitten garantit avoir présenté fidèlement l'état de santé et le comportement connus du chaton au moment de l'adoption, et reste joignable pour toute question relative à son bien-être après le départ.</p>
+
+        <h2>Article 6 — Droit de rétractation</h2>
+        <p>L'adoptant dispose de 14 jours après la remise du chaton pour signaler à l'équipe locale toute incompatibilité majeure. Un accompagnement à la recherche d'une solution adaptée est alors proposé, au cas par cas.</p>
+
+        <h2>Article 7 — Dispositions locales</h2>
+        <p>
+          <strong>France :</strong> conformément au Code rural, tout chaton cédé à titre onéreux ou gratuit doit être identifié avant ses quatre mois.<br />
+          <strong>Luxembourg :</strong> l'identification et l'enregistrement du chaton sont réalisés avant la remise, conformément à la réglementation sur la protection des animaux.<br />
+          <strong>Canada :</strong> les exigences varient selon la province ; l'équipe locale communique à l'adoptant les obligations applicables à sa région.<br />
+          <strong>Suisse :</strong> le chaton est enregistré dans la banque de données AMICUS avant la remise, conformément à la législation fédérale.
+        </p>
+
+        <h2>Article 8 — Signatures</h2>
+        <p>Fait en deux exemplaires, un pour l'association, un pour l'adoptant.</p>
+
+        <div class="signature-row">
+          <div class="signature-box">
+            <span>Signature de l'adoptant</span>
+          </div>
+          <div class="signature-box">
+            <span>Signature HelloKitten</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="center-cta">
+      <p class="muted">Une question sur ce contrat avant de signer ?</p>
+      <a href="/contact" class="btn btn-neon">Contacter l'équipe HelloKitten</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

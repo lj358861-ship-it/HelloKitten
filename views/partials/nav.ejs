@@ -1,0 +1,21 @@
+<header class="site-nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo" aria-label="HelloKitten — accueil">
+      <span class="nav-logo-mark">🐾</span>
+      <span class="nav-logo-text">Hello<span class="accent-cyan">Kitten</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="/" class="<%= page === 'accueil' ? 'is-active' : '' %>">Accueil</a>
+      <a href="/adoption" class="<%= page === 'adoption' ? 'is-active' : '' %>">Adoption</a>
+      <a href="/contrat-adoption" class="<%= page === 'contrat' ? 'is-active' : '' %>">Contrat d'adoption</a>
+      <a href="/contact" class="<%= page === 'contact' ? 'is-active' : '' %>">Contact</a>
+    </nav>
+
+    <a href="/adoption" class="btn btn-neon nav-cta">Voir les chatons</a>
+
+    <button class="nav-burger" id="navBurger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<%- include('partials/head', { title: "Contact — HelloKitten" }) %>
+<body>
+  <%- include('partials/nav', { page }) %>
+
+  <section class="page-header">
+    <p class="eyebrow center">🐾 Contact</p>
+    <h1 class="section-title center">Parlons de votre futur chaton</h1>
+    <p class="page-subtitle center">Sélectionnez votre pays : vous serez mis en relation avec l'équipe HelloKitten correspondante.</p>
+
+    <div class="country-tabs">
+      <% countries.forEach(c => { %>
+        <a href="/contact?pays=<%= c.code %>" class="country-tab <%= activeCountry && activeCountry.code === c.code ? 'is-active' : '' %>">
+          <span><%= c.flag %></span> <%= c.name %>
+        </a>
+      <% }) %>
+    </div>
+  </section>
+
+  <% if (!activeCountry) { %>
+    <section class="section">
+      <div class="empty-state">
+        <span class="empty-emoji">📞</span>
+        <h2>Sélectionnez votre pays</h2>
+        <p>Chaque pays possède son propre numéro et sa propre équipe locale. Choisissez votre pays ci-dessus pour être redirigé vers le bon contact.</p>
+      </div>
+    </section>
+  <% } else { %>
+    <section class="section contact-section">
+
+      <% if (sent) { %>
+        <div class="alert-success">
+          ✅ Message envoyé à l'équipe <%= activeCountry.name %> ! Vous pouvez aussi les joindre directement au <%= activeCountry.phone %>.
+        </div>
+      <% } %>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span class="country-banner-flag"><%= activeCountry.flag %></span>
+          <h2>HelloKitten <%= activeCountry.name %></h2>
+          <p class="contact-line">📍 <%= activeCountry.address %></p>
+          <p class="contact-line">🕒 <%= activeCountry.hours %></p>
+          <p class="contact-line">📞 <%= activeCountry.phone %></p>
+
+          <a class="btn btn-neon btn-block call-btn" href="tel:<%= activeCountry.phoneHref %>">
+            Appeler l'équipe <%= activeCountry.name %> — <%= activeCountry.phone %>
+          </a>
+          <p class="contact-note">En cliquant, votre téléphone compose automatiquement le numéro de l'équipe HelloKitten <%= activeCountry.name %>.</p>
+        </div>
+
+        <form class="contact-form" method="POST" action="/contact">
+          <input type="hidden" name="country" value="<%= activeCountry.code %>" />
+          <h3>Ou écrivez-nous</h3>
+
+          <label>
+            Nom complet
+            <input type="text" name="name" required placeholder="Votre nom" />
+          </label>
+
+          <label>
+            E-mail
+            <input type="email" name="email" required placeholder="vous@exemple.com" />
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" rows="5" required placeholder="Parlez-nous du chaton qui vous intéresse..."></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-neon btn-block">Envoyer à l'équipe <%= activeCountry.name %></button>
+        </form>
+      </div>
+    </section>
+  <% } %>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

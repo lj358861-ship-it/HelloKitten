@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<%- include('partials/head', { title: "Chatons à adopter — HelloKitten" }) %>
+<body>
+  <%- include('partials/nav', { page }) %>
+
+  <section class="page-header">
+    <p class="eyebrow center">🐾 Adoption</p>
+    <h1 class="section-title center">Choisissez un pays pour voir les chatons disponibles</h1>
+    <p class="page-subtitle center">Chaque pays a sa propre équipe, ses propres chatons et son propre tarif d'adoption.</p>
+
+    <div class="country-tabs">
+      <% countries.forEach(c => { %>
+        <a href="/adoption?pays=<%= c.code %>" class="country-tab <%= activeCountry && activeCountry.code === c.code ? 'is-active' : '' %>">
+          <span><%= c.flag %></span> <%= c.name %>
+        </a>
+      <% }) %>
+    </div>
+  </section>
+
+  <% if (!activeCountry) { %>
+    <section class="section">
+      <div class="empty-state">
+        <span class="empty-emoji">🐾</span>
+        <h2>Sélectionnez votre pays</h2>
+        <p>Cliquez sur un drapeau ci-dessus pour découvrir les chatons disponibles à l'adoption et leur prix.</p>
+        <div class="country-grid">
+          <% countries.forEach(c => {
+            const total = kittens.filter(k => k.country === c.code).length;
+          %>
+          <a href="/adoption?pays=<%= c.code %>" class="country-card">
+            <span class="country-flag"><%= c.flag %></span>
+            <h3><%= c.name %></h3>
+            <p class="country-city"><%= c.city %></p>
+            <p class="country-meta"><%= total %> chatons disponibles</p>
+            <span class="country-link">Voir les chatons →</span>
+          </a>
+          <% }) %>
+        </div>
+      </div>
+    </section>
+  <% } else {
+      const list = kittens.filter(k => k.country === activeCountry.code);
+  %>
+    <section class="section">
+      <div class="country-banner">
+        <span class="country-banner-flag"><%= activeCountry.flag %></span>
+        <div>
+          <h2><%= activeCountry.name %></h2>
+          <p><%= activeCountry.city %> · <%= list.length %> chaton<%= list.length > 1 ? 's' : '' %> disponible<%= list.length > 1 ? 's' : '' %> · prix en <%= activeCountry.currency %></p>
+        </div>
+      </div>
+
+      <div class="kitten-grid">
+        <% list.forEach(k => { %>
+          <article class="kitten-card">
+            <div class="kitten-photo" style="background-image:url('/images/<%= k.image %>')">
+              <span class="kitten-badge"><%= k.sex %></span>
+            </div>
+            <div class="kitten-body">
+              <div class="kitten-title-row">
+                <h3><%= k.name %></h3>
+                <span class="kitten-price">
+                  <% if (k.reservationOnly) { %>
+                    Réservation
+                  <% } else { %>
+                    <%= k.price %> <%= activeCountry.symbol %>
+                  <% } %>
+                </span>
+              </div>
+              <p class="kitten-meta"><%= k.breed %> · <%= k.age %></p>
+              <p class="kitten-desc"><%= k.description %></p>
+              <a href="/contact?pays=<%= activeCountry.code %>" class="btn btn-neon btn-block">
+                <%= k.reservationOnly ? 'Réserver ' + k.name : "Je m'intéresse à " + k.name %>
+              </a>
+            </div>
+          </article>
+        <% }) %>
+      </div>
+    </section>
+  <% } %>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

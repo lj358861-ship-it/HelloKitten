@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+<%- include('partials/head', { title: "Page introuvable — HelloKitten" }) %>
+<body>
+  <%- include('partials/nav', { page }) %>
+
+  <section class="section not-found">
+    <span class="empty-emoji">🐾</span>
+    <h1 class="neon-sign small"><span class="neon-line neon-pink">404</span></h1>
+    <p>Ce chaton s'est encore échappé... la page que vous cherchez n'existe pas.</p>
+    <a href="/" class="btn btn-neon">Retour à l'accueil</a>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

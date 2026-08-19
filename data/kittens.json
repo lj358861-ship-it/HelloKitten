@@ -1,0 +1,180 @@
+[
+  {
+    "id": "fr-01",
+    "country": "FR",
+    "name": "Noisette",
+    "breed": "Européen tigré",
+    "age": "9 semaines",
+    "sex": "Femelle",
+    "price": 180,
+    "image": "kitten-01.jpg",
+    "description": "Noisette dort à poings fermés dès qu'on la pose sur un plaid. Câline et discrète, elle adore les fils à gratter et les siestes au soleil."
+  },
+  {
+    "id": "fr-02",
+    "country": "FR",
+    "name": "Pimousse",
+    "breed": "Européen tricolore",
+    "age": "8 semaines",
+    "sex": "Mâle",
+    "price": 170,
+    "image": "kitten-05.jpg",
+    "description": "Petit curieux avec de grandes moustaches, Pimousse observe tout depuis les mains de ceux qui le portent. Très sociable avec les enfants."
+  },
+  {
+    "id": "fr-03",
+    "country": "FR",
+    "name": "Praline",
+    "breed": "Européen roux et blanc",
+    "age": "10 semaines",
+    "sex": "Femelle",
+    "price": 190,
+    "image": "kitten-09.jpg",
+    "description": "Praline a un regard qui fait fondre tout le monde. Joueuse le matin, pot de colle le soir, elle réclame déjà ses câlins."
+  },
+  {
+    "id": "fr-04",
+    "country": "FR",
+    "name": "Chamallow",
+    "breed": "Européen tigré",
+    "age": "11 semaines",
+    "sex": "Mâle",
+    "price": 175,
+    "image": "kitten-13.jpg",
+    "description": "Toujours occupé à faire sa toilette, Chamallow est un adepte de l'ordre et de la propreté. Calme, parfait pour un appartement."
+  },
+  {
+    "id": "lu-01",
+    "country": "LU",
+    "name": "Muffin",
+    "breed": "Européen tigré",
+    "age": "9 semaines",
+    "sex": "Mâle",
+    "price": 200,
+    "image": "kitten-02.jpg",
+    "description": "Muffin ne quitte jamais sa portée des yeux, mais il devient un vrai pot de colle avec les humains qui s'assoient près de lui."
+  },
+  {
+    "id": "lu-02",
+    "country": "LU",
+    "name": "Biscotte",
+    "breed": "Européen gris et blanc",
+    "age": "8 semaines",
+    "sex": "Femelle",
+    "price": 195,
+    "image": "kitten-06.jpg",
+    "description": "Biscotte a de grands yeux clairs et une curiosité sans limite. Elle suit chaque mouvement de la pièce, prête à bondir."
+  },
+  {
+    "id": "lu-03",
+    "country": "LU",
+    "name": "Fripon",
+    "breed": "Européen tigré argenté",
+    "age": "9 semaines",
+    "sex": "Mâle",
+    "price": 200,
+    "image": "kitten-10.jpg",
+    "description": "Fripon porte bien son nom : toujours en équilibre sur quelque chose, il adore explorer et grimper partout."
+  },
+  {
+    "id": "lu-04",
+    "country": "LU",
+    "name": "Câline",
+    "breed": "Européen tigré rose",
+    "age": "10 semaines",
+    "sex": "Femelle",
+    "price": 205,
+    "image": "kitten-14.jpg",
+    "description": "Douce et confiante, Câline se love contre les coussins et ronronne dès qu'on s'approche. Une petite crème."
+  },
+  {
+    "id": "ca-01",
+    "country": "CA",
+    "name": "Beignet",
+    "breed": "Européen crème",
+    "age": "9 semaines",
+    "sex": "Mâle",
+    "price": 260,
+    "image": "kitten-03.jpg",
+    "description": "Beignet est un vrai bonbon : tout doux, tout blond, il se love dans les couvertures et dort les pattes tendues."
+  },
+  {
+    "id": "ca-02",
+    "country": "CA",
+    "name": "Poutine",
+    "breed": "Européen tigré",
+    "age": "8 semaines",
+    "sex": "Femelle",
+    "price": 250,
+    "image": "kitten-07.jpg",
+    "description": "Petite curieuse, Poutine adore observer par-dessus les coussins avant de foncer sur son jouet préféré."
+  },
+  {
+    "id": "ca-03",
+    "country": "CA",
+    "name": "Érable",
+    "breed": "Roux tigré",
+    "age": "14 semaines",
+    "sex": "Mâle",
+    "price": 240,
+    "image": "kitten-11.jpg",
+    "description": "Érable est un explorateur né : il inspecte chaque recoin de la maison le museau en avant, plein d'assurance."
+  },
+  {
+    "id": "ca-04",
+    "country": "CA",
+    "name": "Sirop",
+    "breed": "Européen crème",
+    "age": "7 semaines",
+    "sex": "Femelle",
+    "price": 255,
+    "image": "kitten-15.jpg",
+    "description": "Toute petite boule de poils crème aux yeux bleus, Sirop découvre le monde avec de grands yeux émerveillés."
+  },
+  {
+    "id": "ch-01",
+    "country": "CH",
+    "name": "Cannelle",
+    "breed": "Européen tigré roux",
+    "age": "9 semaines",
+    "sex": "Femelle",
+    "price": 220,
+    "image": "kitten-04.jpg",
+    "description": "Cannelle fait de longues siestes bien roulée en boule. Une fois réveillée, elle réclame les câlins sans détour."
+  },
+  {
+    "id": "ch-02",
+    "country": "CH",
+    "name": "Domino",
+    "breed": "Européen noir et blanc",
+    "age": "10 semaines",
+    "sex": "Mâle",
+    "price": 215,
+    "image": "kitten-08.jpg",
+    "description": "Avec son masque noir et blanc, Domino a un charme fou. Posé et affectueux, il aime observer avant d'agir."
+  },
+  {
+    "id": "ch-03",
+    "country": "CH",
+    "name": "Flocon",
+    "breed": "Européen tigré",
+    "age": "3 semaines",
+    "sex": "Mâle",
+    "price": 0,
+    "image": "kitten-16.jpg",
+    "description": "Flocon vient tout juste de naître et grandit encore auprès de sa maman. Réservation possible dès maintenant, adoption dès le sevrage complet.",
+    "reservationOnly": true
+  },
+  {
+    "id": "ch-04",
+    "country": "CH",
+    "name": "Étincelle",
+    "breed": "Européen tigré",
+    "age": "3 semaines",
+    "sex": "Femelle",
+    "price": 0,
+    "image": "kitten-17.jpg",
+    "description": "Étincelle est encore blottie contre sa fratrie. Trop jeune pour partir, elle peut déjà être réservée par une famille patiente.",
+    "reservationOnly": true
+  }
+]

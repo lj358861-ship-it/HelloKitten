@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<%- include('partials/head', { title: "HelloKitten — Adoptez un chaton en France, Luxembourg, Canada et Suisse" }) %>
+<body>
+  <%- include('partials/nav', { page }) %>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-carousel" id="heroCarousel">
+      <% carouselOrder.forEach((img, i) => { %>
+        <div class="hero-slide <%= i === 0 ? 'is-active' : '' %>" style="background-image:url('/images/<%= img %>')"></div>
+      <% }) %>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow">🐾 Association d'adoption féline</p>
+      <h1 class="neon-sign" aria-label="HelloKitten">
+        <span class="neon-line neon-pink">Hello</span><span class="neon-line neon-cyan">Kitten</span>
+      </h1>
+      <p class="hero-slogan" id="heroSlogan"></p>
+
+      <div class="hero-actions">
+        <a href="/adoption" class="btn btn-neon">Découvrir les chatons</a>
+        <a href="/contact" class="btn btn-ghost">Nous contacter</a>
+      </div>
+
+      <div class="hero-countries">
+        <span class="hero-countries-label">Disponible dans</span>
+        <div class="hero-country-pills">
+          <% countries.forEach(c => { %>
+            <a href="/adoption?pays=<%= c.code %>" class="pill"><%= c.flag %> <%= c.name %></a>
+          <% }) %>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-arrow prev" id="prevSlide" aria-label="Photo précédente">‹</button>
+    <button class="carousel-arrow next" id="nextSlide" aria-label="Photo suivante">›</button>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
+
+  <!-- COMMENT ÇA MARCHE -->
+  <section class="section how-it-works">
+    <p class="eyebrow center">Le parcours d'adoption</p>
+    <h2 class="section-title center">Trois étapes avant les câlins</h2>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="step-number">01</span>
+        <h3>Choisissez votre pays</h3>
+        <p>France, Luxembourg, Canada ou Suisse : sélectionnez votre pays pour voir les chatons disponibles près de chez vous et leur tarif d'adoption.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">02</span>
+        <h3>Craquez pour un chaton</h3>
+        <p>Consultez les profils, les photos et les petites histoires de chaque chaton, puis contactez l'équipe locale correspondante.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-number">03</span>
+        <h3>Signez et accueillez</h3>
+        <p>Nous validons ensemble le contrat d'adoption, puis votre nouveau compagnon prend la direction de son nouveau foyer.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYS -->
+  <section class="section countries-section">
+    <p class="eyebrow center">Où adopter</p>
+    <h2 class="section-title center">HelloKitten vous accompagne dans 4 pays</h2>
+
+    <div class="country-grid">
+      <% countries.forEach(c => {
+        const total = kittens.filter(k => k.country === c.code).length;
+        const prices = kittens.filter(k => k.country === c.code && !k.reservationOnly).map(k => k.price);
+        const min = prices.length ? Math.min(...prices) : 0;
+        const max = prices.length ? Math.max(...prices) : 0;
+      %>
+      <a href="/adoption?pays=<%= c.code %>" class="country-card">
+        <span class="country-flag"><%= c.flag %></span>
+        <h3><%= c.name %></h3>
+        <p class="country-city"><%= c.city %></p>
+        <p class="country-meta"><%= total %> chatons · dès <%= min %> <%= c.symbol %></p>
+        <span class="country-link">Voir les chatons →</span>
+      </a>
+      <% }) %>
+    </div>
+  </section>
+
+  <!-- CHATONS EN VEDETTE -->
+  <section class="section featured-section">
+    <p class="eyebrow center">Coups de cœur</p>
+    <h2 class="section-title center">Ils attendent leur famille</h2>
+
+    <div class="kitten-strip">
+      <% kittens.slice(0, 8).forEach(k => {
+        const country = countries.find(c => c.code === k.country);
+      %>
+      <a href="/adoption?pays=<%= k.country %>" class="kitten-mini-card">
+        <div class="kitten-mini-photo" style="background-image:url('/images/<%= k.image %>')"></div>
+        <div class="kitten-mini-info">
+          <strong><%= k.name %></strong>
+          <span><%= country.flag %> <%= k.reservationOnly ? 'Bientôt disponible' : (k.price + ' ' + country.symbol) %></span>
+        </div>
+      </a>
+      <% }) %>
+    </div>
+
+    <div class="center-cta">
+      <a href="/adoption" class="btn btn-neon">Voir tous les chatons</a>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section cta-banner">
+    <div class="cta-banner-inner">
+      <h2>Une question avant d'adopter ?</h2>
+      <p>Notre équipe locale répond à vos questions sur la santé, le caractère ou les démarches d'adoption de chaque chaton.</p>
+      <a href="/contact" class="btn btn-neon">Contacter l'équipe HelloKitten</a>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>
